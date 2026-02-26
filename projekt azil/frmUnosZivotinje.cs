@@ -46,7 +46,7 @@ namespace projekt_azil
          checkBox2.Checked + "|" +
          textBox4.Text;
 
-            Admin.SaveItem(zapis);
+            Admin.SpremiZivotinju(zapis);
             MessageBox.Show("Stavka spremljena!");
         }
 
